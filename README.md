@@ -1,37 +1,73 @@
-# Project Spine
+<div align="center">
 
-Xposed/DexKit module for Spotify modifications.
+# 🎵 Spine
 
-## Quick Start
+**A modern Xposed module for Spotify.**
 
-## -> Working Builds in Releases (no logouts, no session invalidations, full premium)
+Unlock Premium, strip attestation, and stay invisible to tamper checks — rooted or rootless.
 
-### Prerequisites
-- Android Studio / Gradle 9+
-- JDK 17
-- Xposed Framework or LSPosed installed
+<br />
 
-### Build
+![Platform](https://img.shields.io/badge/Platform-Android%208.1%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Frameworks](https://img.shields.io/badge/Frameworks-Vector%20%7C%20LSPosed%20%7C%20LSPatch-8B5CF6?style=for-the-badge)
+![Language](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Version](https://img.shields.io/badge/Version-0.3.0-F59E0B?style=for-the-badge)
 
-**Debug build:**
-```bash
-./gradlew assembleDebug
-```
-APK: `app/build/outputs/apk/debug/app-debug.apk`
+</div>
 
-**Release build:**
-```bash
-./gradlew assembleRelease
-```
-APK: `app/build/outputs/apk/release/app-release.apk`
+---
 
-### Install
+## Overview
 
-1. Build debug APK
-2. Open LSPosed Manager → Modules
-3. Select the module and enable it
-4. Force stop Spotify and reopen
+Spine hooks the Spotify app at runtime to unlock paid features and keep login working on
+modified installs. It resolves everything through [DexKit](https://luckypray.org/DexKit/en/)
+fingerprints instead of hardcoded names, so it survives Spotify updates and obfuscated builds.
 
-### Credits
-Based on RevancedXposed_Spotify by chsbuffer
-[DexKit](https://luckypray.org/DexKit/en/): a high-performance dex runtime parsing library.
+## Features
+
+- 🎧 Unlocked player
+- 🚫 No ads
+- ⏭️ Unlimited skips
+- ▶️ On-demand play
+- 🔗 Clean shared links
+- 📲 Works rootless &amp; undetected
+
+## Compatibility
+
+| Requirement | Supported |
+| :-- | :-- |
+| **Target app** | Spotify (`com.spotify.music`) |
+| **Android** | 8.1 (API 27) and newer |
+| **Rooted** | [Vector](https://github.com/JingMatrix/Vector) (formerly LSPosed) or [LSPosed](https://github.com/LSPosed/LSPosed) (Xposed API 93+) |
+| **Rootless** | [LSPatch](https://github.com/JingMatrix/LSPatch) — standalone and **integrated/embedded** mode |
+
+## Installation
+
+### Rooted — Vector / LSPosed
+
+1. Install the Spine APK.
+2. Open the **Vector (or LSPosed) Manager → Modules**, enable Spine, and tick **Spotify** in its scope.
+3. Force-stop Spotify and reopen it.
+
+### Rootless — LSPatch
+
+1. Patch the Spotify APK with [LSPatch](https://github.com/JingMatrix/LSPatch), selecting the Spine APK as an embedded module.
+2. Install the patched APK (uninstall stock Spotify first if present).
+3. Launch Spotify — Spine's detection bypass keeps the re-signed, sideloaded build looking stock.
+
+> Grab a build from the [Releases](https://github.com/Sonicbird21/spine/releases) page.
+
+## Credits
+
+- Based on **RevancedXposed_Spotify** by [chsbuffer](https://github.com/chsbuffer).
+- [DexKit](https://luckypray.org/DexKit/en/) — high-performance dex runtime parsing.
+- [LSPosed](https://github.com/LSPosed/LSPosed) & [LSPatch](https://github.com/JingMatrix/LSPatch) frameworks.
+
+---
+
+<div align="center">
+
+**Disclaimer** — Spine is an independent project for educational study and security research only.
+It is not affiliated with, endorsed by, or sponsored by Spotify AB. Use at your own risk.
+
+</div>
