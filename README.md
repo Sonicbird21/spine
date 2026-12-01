@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🎵 Spine
+<img src=".github/spine-1024px.png" alt="Spine logo" width="120" />
+
+# Spine
 
 **A modern Xposed module for Spotify.**
 
