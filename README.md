@@ -13,7 +13,7 @@ Unlock Premium, strip attestation, and stay invisible to tamper checks, rooted o
 ![Platform](https://img.shields.io/badge/Platform-Android%208.1%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Frameworks](https://img.shields.io/badge/Frameworks-Vector%20%7C%20LSPosed%20%7C%20LSPatch-8B5CF6?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Version](https://img.shields.io/badge/Version-0.3.0-F59E0B?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-0.4.0-F59E0B?style=for-the-badge)
 
 <br />
 
