@@ -36,7 +36,7 @@ Requires Android 8.1+ and the official Spotify app (`com.spotify.music`).
 > [!IMPORTANT]
 > Rootless builds only support **email OTP login** (email + one-time code). Google and Facebook login won't work.
 
-**Easiest:** download the prepatched Spotify APK from [spine.re](https://spine.re) and install it. If you already have Spotify installed, uninstall it first (this removes its local data and downloads).
+**Easiest:** download the prepatched Spotify APK from [spine.re](https://spine.re) and install it. If you already have Spotify installed, uninstall it first.
 
 **Patch it yourself:** patch your Spotify APK with [LSPatch](https://github.com/JingMatrix/LSPatch) in **embedded** or **integrated** mode, using the Spine APK from [Releases](https://github.com/Sonicbird21/spine/releases/latest) as the module. Then install the patched APK.
 
